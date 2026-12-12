@@ -4,6 +4,12 @@ The teacher takes a **live** photo of the class in the web app. The system detec
 one to the students' admission photos, maps them to roll numbers and marks attendance for that subject's lecture.
 Gallery uploads are not possible, and every photo is stamped with server time and GPS location.
 
+PPT Link:
+https://drive.google.com/file/d/1HLGUuUxWMNIOouPvTapkgGUBNdT0QGXw/view?usp=sharing 
+
+Research Report:
+https://drive.google.com/file/d/1WnqoLMCKPPlwjXuUqk9Hgj7y6QNtHNMU/view?usp=sharing 
+
 ## Production setup
 | Part | Service | Folder |
 |---|---|---|
