@@ -83,3 +83,7 @@ while the camera page is open. These checks stop casual proxying; a native app w
 4. The InsightFace models are licensed for **non-commercial research only** — fine for a college project;
    a commercial deployment needs a licensed model.
 5. Set a retention period for class photos.
+
+## Login Credentials 
+email id: maifakehoon@gmail.com
+password: 123456789
