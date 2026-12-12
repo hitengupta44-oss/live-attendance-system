@@ -10,6 +10,9 @@ https://drive.google.com/file/d/1HLGUuUxWMNIOouPvTapkgGUBNdT0QGXw/view?usp=shari
 Research Report:
 https://drive.google.com/file/d/1WnqoLMCKPPlwjXuUqk9Hgj7y6QNtHNMU/view?usp=sharing 
 
+Video Link:
+https://drive.google.com/file/d/16VLJwVb8baSSXYJ8tewbAz0ql-o4ZGMK/view?usp=sharing 
+
 ## Production setup
 | Part | Service | Folder |
 |---|---|---|
